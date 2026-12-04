@@ -17,6 +17,7 @@ def main(src, dst):
         "missing_values": int(df.isna().sum().sum()),
         "total_revenue": round(float(df["total_amount"].sum()), 2),
         "avg_order_value": round(float(df["total_amount"].mean()), 2),
+        "median_order_value": round(float(df["total_amount"].median()), 2),
         "high_value_orders": int(df["is_high_value"].sum()),
     }
     Path(dst).parent.mkdir(parents=True, exist_ok=True)

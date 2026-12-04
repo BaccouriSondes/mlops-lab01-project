@@ -43,10 +43,10 @@ stages:
       size: 1446
     - path: src/stats.py
       hash: md5
-      md5: 352f8f3354435ff963724d5f435ae901
-      size: 935
+      md5: f412a6d65270e678e6f6c0931a0d8659
+      size: 1015
     outs:
     - path: metrics/stats.json
       hash: md5
-      md5: a92583cc58c45417c1e2090979c7c52d
-      size: 143
+      md5: 3922b8d023db5cdb2ae78c719bd72021
+      size: 174
